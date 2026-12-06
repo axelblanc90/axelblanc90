@@ -16,12 +16,13 @@ Me enfoco en **análisis de datos, ingeniería ETL/SQL, evaluación y QA de sist
 | Proyecto | Área | Stack principal | Resultados clave |
 | :--- | :--- | :--- | :--- |
 | **[RawDoc-Pipeline](https://github.com/axelblanc90/RawDoc-Pipeline)** *(co-desarrollo y QA — original en [micasaul/RawDoc-Pipeline](https://github.com/micasaul/RawDoc-Pipeline))* | Document AI / OCR / QA | Python, YOLO11m, Tesseract 5, OpenCV, Docker | **94,1% F1/Recall** en firmas (vs. 58,8% baseline), **100% tablas (15/15)**, **-87,9% CER** (15,84% a 1,92%), validado en 250 págs. |
+| **[Retail Vision — Data Warehouse & BI](https://github.com/axelblanc90/retail-vision-data-warehouse-bi)** | Data Warehouse / ETL / BI | PostgreSQL, Python (Pandas), Esquema Estrella, Tableau | Doble tabla de hechos (`fact_ventas` y `fact_costos_operacionales`), ETL automatizado y detección de sucursales atípicas vía Z-Score (`\|Z\| > 2`). |
 | **[Steam Genre Association Mining](https://github.com/axelblanc90/steam-genre-association-mining)** | Datos / ETL / Data Mining | Python, Pandas, mlxtend, SQLite, Seaborn | ETL y limpieza sobre **125.855 juegos** (117.432 válidos), A-Priori vs. FP-Growth y estabilidad temporal (66 reglas en SQLite). |
 | **[Parallel Image Cartoonization (HPC)](https://github.com/axelblanc90/parallel-image-cartoonization-hpc)** | Computación Paralela | C/C++, OpenMP, MPI, Python | 4 arquitecturas validadas 100% byte a byte hasta 5000×5000 px: hasta **3,78x speedup** (8 hilos) y **92,6% eficiencia** (2 hilos). |
 | **[BBDD-NSQL](https://github.com/axelblanc90/BBDD-NSQL)** | NoSQL / Contenedores | Docker Compose, MongoDB, Redis, Node.js, React, Leaflet | App geoespacial multicontenedor con consultas geoespaciales en MongoDB y doble instancia de Redis. |
 | **[AgroPulse & Mobile Systems](https://github.com/axelblanc90/Desarrollo-de-aplicaciones-M-viles)** | Telemetría / Offline-First | React Native, TypeScript, Supabase (RLS), Kafka/Redpanda, Docker, Jest | Telemetría agrícola en tiempo real con cola offline, 19 tests en Jest, además de [Network Diagnostics](https://github.com/axelblanc90/Tp6_-programaci-n-M-vil) y [Satellite Tracker](https://github.com/axelblanc90/Tp7_programacion-Movil). |
 
-> También trabajé en **Retail Vision** (Data Warehouse en esquema estrella en PostgreSQL, ETL en Python y dashboards de rentabilidad con detección de outliers vía Z-Score), en el preprocesamiento NLP del asistente **PTAH** y como coautor/expositor del **Protocolo DoEVC** (III Jornadas Trinacionales, UdelaR, 2026).
+> También trabajé en el preprocesamiento NLP del asistente conversacional **PTAH** y como coautor y expositor del **Protocolo DoEVC** (III Jornadas Trinacionales de Educación Superior, UdelaR, 2026).
 
 ---
 
